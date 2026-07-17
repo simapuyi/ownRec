@@ -1,0 +1,14 @@
+{
+  "project_name": "TSRec-Lite",
+  "dataset": "Office_Products",
+  "max_reviews": 200000,
+  "max_users": 1000,
+  "max_items": 2000,
+  "k_core": 5,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "sid_levels": 3,
+  "sid_clusters": 64,
+  "llm": "Qwen/Qwen2.5-0.5B",
+  "max_history": 20,
+  "max_length": 256
+}
